@@ -1,4 +1,4 @@
-# woman-commit-to-it
+# assistant script
 
 - hacker github woman
 - route param
