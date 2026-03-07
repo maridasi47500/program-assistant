@@ -1,0 +1,4 @@
+<h1># program-assistant</h1>
+<p>va a la route /script/1?mytext1=how are you?</p>
+<p>et ca va faire echo"how are you" dans ton navigateur ou back end </p>
+<p>script qui imprime ce que tu lui dis (script n°1)</p>
